@@ -1,3 +1,3 @@
 # StarQuew wiki space
 
-Use the sidebar to browse for content
+Use the **Pages** right sidebar to browse for content
