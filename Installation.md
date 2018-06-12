@@ -29,5 +29,29 @@ You will however need to define a user for the StarQuew backend service.
 For your convenience, it is recommended to use the current user.
 
 
+To configure the StarQuew main user, simply open a shell and run the following commands:
+
+```
+whoami # Returns the current username, in this example "marco"
+
+sudo systemctl edit StarQuew
+```
+This will open a text editor, usually `vim` or `nano`.
+
+Then, type the following into the editor:
+```
+[Service]
+User=marco
+```
+
+Save and exit: `:wq` with `vim`, `CTRL+X` with `nano`.
+
+Now enable and start the `StarQuew` web service:
+```
+sudo systemctl enable StarQuew
+sudo systemctl start StarQuew
+```
+
+StarQuew should now be accessible from your web browser at [http://localhost](http://localhost)
 
 
