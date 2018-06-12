@@ -1,1 +1,5 @@
-Welcome to the StarQuew wiki!
+# StarQuew wiki page
+
+## Resources:
+
+ - [FAQ](FAQ)
