@@ -1,5 +1,3 @@
-# StarQuew wiki page
+# StarQuew wiki space
 
-## Resources:
-
- - [FAQ](FAQ)
+Use the sidebar to browse for content
