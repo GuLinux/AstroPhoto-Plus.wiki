@@ -1,3 +1,7 @@
+ - improve packaging:
+   - better tar archive with detailed instructions
+   - remove forced configuration of nginx
+   - use python virtualenv
  - Allow to resume sequences
  - Sequence and/or sequence item templates
  - Image viewer (preview, histogram)
