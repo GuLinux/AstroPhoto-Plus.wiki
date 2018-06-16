@@ -16,6 +16,8 @@ This will be the artifact/file ending by `.deb`.
 
 Install INDI, either from your distribution packages, or (recommended) getting the latest INDI build from the [INDI website](http://indilib.org).
 
+A web server (apache or nginx) is also required. If you don't have one already installed, the debian/ubuntu package will pull one for you (by default nginx).
+
 #### Installation
 
 Just double click the `.deb` file. You will be asked for a password to perform the installation.
@@ -24,10 +26,16 @@ Just double click the `.deb` file. You will be asked for a password to perform t
 
 For the most part StarQuew will autoconfigure itself, or provide configuration parameters on the Settings page.
 
-You will however need to define a user for the StarQuew backend service.
+You will however need to define a user for the StarQuew backend service, and to configure the web server to serve the frontend app.
 
-For your convenience, it is recommended to use the current user.
+There is now a bash script that will setup everything automatically for you.
 
+Just run `StarQuew-ctl autosetup` on a terminal after installing the package, and follow the instructions.
+
+For more options, try `StarQuew-ctl --help`.
+
+
+##### Manual configuration (deprecated)
 
 To configure the StarQuew main user, simply open a shell and run the following commands:
 
