@@ -22,6 +22,10 @@ A web server (apache or nginx) is also required. If you don't have one already i
 
 Just double click the `.deb` file. You will be asked for a password to perform the installation.
 
+Command line installation:
+```
+sudo apt install ./StarQuew-<version>.deb
+
 #### Configuration
 
 For the most part StarQuew will autoconfigure itself, or provide configuration parameters on the Settings page.
@@ -30,9 +34,29 @@ You will however need to define a user for the StarQuew backend service, and to 
 
 There is now a bash script that will setup everything automatically for you.
 
-Just run `StarQuew-ctl autosetup` on a terminal after installing the package, and follow the instructions.
+Open a terminal and run the following command:
+```
+StarQuew-ctl autosetup
+```
 
-For more options, try `StarQuew-ctl --help`.
+Just follow the instructions on screen, and *StarQuew* will start automatically after setup finishes.
+
+Run:
+```
+StarQuew-ctl logs
+```
+
+To check if the server started correctly.
+
+Then open your browser to [http://localhost](http://localhost).
+
+#### Upgrading
+
+After downloading the new `.deb` file, run the following commands:
+```
+./sudo apt install ./StarQuew-<new-version>.deb
+sudo StarQuew-ctl restart
+
 
 
 ##### Manual configuration (deprecated)
