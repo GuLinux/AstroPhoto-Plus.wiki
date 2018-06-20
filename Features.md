@@ -1,10 +1,10 @@
 # Key points and features
 
  - Web application
-Ideal usage for Raspberry Pi and other embedded environments, where a lightweight app is helpful reducing system load.
+   - Ideal usage for Raspberry Pi and other embedded environments, where a lightweight app is helpful reducing system load.
 You can load *StarQuew* on your remote Raspberry Pi, and configure it using your laptop, tablet, or even mobile phone using a normal browser.
  - Simple
-*StarQuew* aims to be a "no fuss" application. If you have a simple environment, and you get lost in the complexity of more complex astronomical capture applications, then StarQuew is for you!
+  - *StarQuew* aims to be a "no fuss" application. If you have a simple environment, and you get lost in the complexity of more complex astronomical capture applications, then StarQuew is for you!
 
  - Sequences management
    - images shooting sequences
