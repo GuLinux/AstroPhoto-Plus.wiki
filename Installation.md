@@ -57,33 +57,15 @@ After downloading the new `.deb` file, run the following commands:
 ./sudo apt install ./StarQuew-<new-version>.deb
 sudo StarQuew-ctl restart
 
+### Other distributions
 
+Grab the `.tar.gz` archive present in the releases/development builds pages.
 
-##### Manual configuration (deprecated)
-
-To configure the StarQuew main user, simply open a shell and run the following commands:
+Unpack the archive to your system directory using the following command:
 
 ```
-whoami # Returns the current username, in this example "marco"
-
-sudo systemctl edit StarQuew
-```
-This will open a text editor, usually `vim` or `nano`.
-
-Then, type the following into the editor:
-```
-[Service]
-User=marco
+sudo tar xf StarQuew-<version>.tar.gz -C /usr --strip-components=1
 ```
 
-Save and exit: `:wq` with `vim`, `CTRL+X` with `nano`.
-
-Now enable and start the `StarQuew` web service:
-```
-sudo systemctl enable StarQuew
-sudo systemctl start StarQuew
-```
-
-StarQuew should now be accessible from your web browser at [http://localhost](http://localhost)
-
+You can now follow the steps as described in the **Configuration** secton of the **Debian/Ubuntu** section
 
