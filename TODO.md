@@ -1,3 +1,6 @@
+ - Dark theme
+ - Refine UI colours for disable items (might be unnecessary with a custom dark theme)
+ - Remaining exposure time in Camera
  - Allow to resume sequences
  - Sequence and/or sequence item templates
  - focusing help (depends on image viewer)
