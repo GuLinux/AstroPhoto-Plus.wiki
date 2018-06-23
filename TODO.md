@@ -1,4 +1,3 @@
- - Dark theme
  - Refine UI colours for disable items (might be unnecessary with a custom dark theme)
  - Improve navigation (back to the last page if clicking on the navigation bar)
  - Fix issue on touch devices, click reloading page
