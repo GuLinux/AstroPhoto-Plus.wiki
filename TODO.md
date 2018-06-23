@@ -1,6 +1,5 @@
  - Improve navigation (back to the last page if clicking on the navigation bar)
  - Fix issue on touch devices, click reloading page
- - Remaining exposure time in Camera
  - Allow to resume sequences
  - Sequence and/or sequence item templates
  - focusing help (depends on image viewer)
