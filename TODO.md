@@ -1,4 +1,3 @@
- - Fix indi property sequence item
  - Improve navigation (back to the last page if clicking on the navigation bar)
  - Fix issue on touch devices, click reloading page
  - Allow to resume sequences
