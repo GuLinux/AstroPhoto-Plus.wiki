@@ -7,5 +7,3 @@
  - Polar alignment module (depends on alignment module)
  - Telescope control
  - Autoguider (via PHD, or custom implementation)
- - Images browser
- - Last image preview in sequence
