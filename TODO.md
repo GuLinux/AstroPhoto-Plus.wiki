@@ -1,3 +1,4 @@
+## Features
  - Improve navigation (back to the last page if clicking on the navigation bar)
  - Fix issue on touch devices, click reloading page
  - Allow to resume sequences
@@ -7,3 +8,6 @@
  - Polar alignment module (depends on alignment module)
  - Telescope control
  - Autoguider (via PHD, or custom implementation)
+
+## Bugfixes
+ - sequence starts even when filter wheel is disconnected
