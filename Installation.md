@@ -18,6 +18,8 @@ Install INDI, either from your distribution packages, or (recommended) getting t
 
 A web server (apache or nginx) is also required. If you don't have one already installed, the debian/ubuntu package will pull one for you (by default nginx).
 
+Redis is also required for data storage.
+
 #### Installation
 
 Just double click the `.deb` file. You will be asked for a password to perform the installation.
