@@ -95,9 +95,7 @@ This will start backend and frontend dev servers, as well as other dependencies 
 For actual hardware (camera, filter wheels) testing you need to run the application without docker.
 
 You will need to install a webserver serving both backend and frontend endpoints.
-A good starting point for the web server is to use the docker development environment configuration file: https://github.com/GuLinux/StarQuew/tree/master/docker-compose/dev-server/nginx-conf.d
-
-Just replace `backend` and `frontend` addresses with `localhost`.
+There is an example configuration file in the `config/dev-webserver-conf` directory for nginx.
 
 You will also need a redis instance, that must already be up and running before starting backend server.
 
