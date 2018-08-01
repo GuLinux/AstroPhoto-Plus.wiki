@@ -2,7 +2,7 @@
 
 At the moment you can choose between debian/ubuntu packages and generic tar archives.
 
-You will find the available files under the [Releases](https://github.com/GuLinux/StarQuew/releases) github page for stable releases (none yet!).
+You will find the available files under the [Releases](https://github.com/GuLinux/StarQuew/releases) github page for stable releases.
 
 You can also download the latest build snapshots from the [development builds page](https://gulinux.net/downloads/StarQuew/). Higher numbers mean more recent build.
 
