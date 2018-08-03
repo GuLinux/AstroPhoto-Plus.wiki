@@ -59,8 +59,15 @@ After downloading the new `.deb` file, run the following commands:
 ./sudo apt install ./StarQuew-<new-version>.deb
 sudo StarQuew-ctl restart
 
+### Arch Linux
+
+There is now an AUR build here: [https://aur.archlinux.org/packages/starquew/](https://aur.archlinux.org/packages/starquew/).
+
+After installing the package, follow the instructions below in *Other distributions*, skipping to the *Configuration* subsection.
+
 ### Other distributions
 
+#### Install files
 Grab the `.tar.gz` archive present in the releases/development builds pages.
 
 Unpack the archive to your system directory using the following command:
@@ -69,7 +76,18 @@ Unpack the archive to your system directory using the following command:
 sudo tar xf StarQuew-<version>.tar.gz -C /usr --strip-components=1
 ```
 
-You can now follow the steps as described in the **Configuration** secton of the **Debian/Ubuntu** section
+#### Configuration
+
+Firstly, you need to configure the backend server:
+```
+sudo StarQuew-ctl setup-backend $USER
+sudo StarQuew-ctl start-redis
+sudo StarQuew-ctl autostart
+```
+
+Watch for proper boot using `StarQuew-ctl logs`, and then open your browser to [http://localhost:5000](http://localhost:5000).
+
+You should also install a web server (nginx is highly recommended). Sample configuration files can be found here: [https://github.com/GuLinux/StarQuew/tree/master/config/prod-webserver-conf](https://github.com/GuLinux/StarQuew/tree/master/config/prod-webserver-conf). You should refer to your webserver distribution docs on how to include these files, as this changes depending on packaging choices.
 
 
 ### Development
