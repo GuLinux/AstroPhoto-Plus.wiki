@@ -16,6 +16,7 @@
  - [ ] Telescope control
  - [ ] Autoguider (via PHD, or custom implementation)
  - [ ] Keyboard shortcuts
+ - [ ] Add min/max validation for exposure sequence item depending on camera values
 
 ## Bugfixes
  - [ ] histogram doesn't update correctly
