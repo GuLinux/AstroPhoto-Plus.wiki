@@ -6,7 +6,7 @@
    - [ ] Native browser notifications (depends on ssl certificate)
    - [ ] Play sound on server for critical events
    - [ ] Mobile react native app might use its own notification system
- - [ ] Allow to export/import sequences
+ - [x] Allow to export/import sequences
  - [ ] Bulk edit (might be mitigated by export/import)
  - [ ] Allow to resume sequences
  - [ ] Sequence and/or sequence item templates
