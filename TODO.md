@@ -3,6 +3,7 @@
    - [ ] Pause sequence (timed, or with "Continue?" modal dialog)
    - [ ] Set work directory
  - [ ] Allow to export/import sequences
+ - [ ] Bulk edit (might be mitigated by export/import)
  - [ ] Allow to resume sequences
  - [ ] Sequence and/or sequence item templates
  - [ ] focusing help (depends on image viewer)
