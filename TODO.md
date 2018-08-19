@@ -10,6 +10,7 @@
  - [ ] Polar alignment module (depends on alignment module)
  - [ ] Telescope control
  - [ ] Autoguider (via PHD, or custom implementation)
+ - [ ] Keyboard shortcuts
 
 ## Bugfixes
  - [ ] histogram doesn't update correctly
