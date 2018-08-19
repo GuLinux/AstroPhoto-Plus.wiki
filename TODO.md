@@ -1,15 +1,15 @@
 ## Features
  - new commands:
-   - Pause sequence (timed, or with "Continue?" modal dialog)
-   - Set work directory
- - Allow to export/import sequences
- - Allow to resume sequences
- - Sequence and/or sequence item templates
- - focusing help (depends on image viewer)
- - Alignment moodule (https://github.com/Jusas/astrometry-api-lite ?)
- - Polar alignment module (depends on alignment module)
- - Telescope control
- - Autoguider (via PHD, or custom implementation)
+   - [ ] Pause sequence (timed, or with "Continue?" modal dialog)
+   - [ ] Set work directory
+ - [ ] Allow to export/import sequences
+ - [ ] Allow to resume sequences
+ - [ ] Sequence and/or sequence item templates
+ - [ ] focusing help (depends on image viewer)
+ - [ ] Alignment moodule (https://github.com/Jusas/astrometry-api-lite ?)
+ - [ ] Polar alignment module (depends on alignment module)
+ - [ ] Telescope control
+ - [ ] Autoguider (via PHD, or custom implementation)
 
 ## Bugfixes
- - histogram doesn't update correctly
+ - [ ] histogram doesn't update correctly
