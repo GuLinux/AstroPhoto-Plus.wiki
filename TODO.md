@@ -2,6 +2,10 @@
  - new commands:
    - [ ] Pause sequence (timed, or with "Continue?" modal dialog)
    - [ ] Set work directory
+ - Notification system:
+   - [ ] Native browser notifications (depends on ssl certificate)
+   - [ ] Play sound on server for critical events
+   - [ ] Mobile react native app might use its own notification system
  - [ ] Allow to export/import sequences
  - [ ] Bulk edit (might be mitigated by export/import)
  - [ ] Allow to resume sequences
