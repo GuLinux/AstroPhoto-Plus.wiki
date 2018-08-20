@@ -17,6 +17,7 @@
  - [ ] Autoguider (via PHD, or custom implementation)
  - [ ] Keyboard shortcuts
  - [ ] Add min/max validation for exposure sequence item depending on camera values
+ - [ ] Better name for sequence files if no filter wheel is available
 
 ## Bugfixes
  - [ ] histogram doesn't update correctly
