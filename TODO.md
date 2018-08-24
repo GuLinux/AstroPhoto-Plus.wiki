@@ -19,6 +19,7 @@
  - [ ] Add min/max validation for exposure sequence item depending on camera values
  - [ ] Better name for sequence files if no filter wheel is available
  - [ ] Allow to specify display name for sequences and jobs
+ - [ ] Config for setting max memory size for exposure sequences
 
 ## Bugfixes
  - [ ] histogram doesn't update correctly
