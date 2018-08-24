@@ -8,7 +8,7 @@
    - [ ] Mobile react native app might use its own notification system
  - [x] Allow to export/import sequences
  - [ ] Bulk edit (might be mitigated by export/import)
- - [ ] Allow to resume sequences
+ - [x] Allow to resume sequences
  - [ ] Sequence and/or sequence item templates
  - [ ] focusing help (depends on image viewer)
  - [ ] Alignment moodule (https://github.com/Jusas/astrometry-api-lite ?)
