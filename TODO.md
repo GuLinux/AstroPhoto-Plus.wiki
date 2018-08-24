@@ -23,3 +23,4 @@
 ## Bugfixes
  - [ ] histogram doesn't update correctly
  - [ ] Rename "devices" to "drivers" in INDI service page
+ - [ ] Rename "Sequence Item" to "Job"
