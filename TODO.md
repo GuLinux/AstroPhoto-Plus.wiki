@@ -11,7 +11,7 @@
  - [x] Allow to resume sequences
  - [ ] Sequence and/or sequence item templates
  - [ ] focusing help (depends on image viewer)
- - [ ] Alignment moodule (https://github.com/Jusas/astrometry-api-lite ?)
+ - [ ] Alignment moodule (using INDI alignment driver)
  - [ ] Polar alignment module (depends on alignment module)
  - [ ] Telescope control
  - [ ] Autoguider (via PHD, or custom implementation)
@@ -22,3 +22,4 @@
 
 ## Bugfixes
  - [ ] histogram doesn't update correctly
+ - [ ] Rename "devices" to "drivers" in INDI service page
