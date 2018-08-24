@@ -18,7 +18,7 @@
  - [ ] Keyboard shortcuts
  - [ ] Add min/max validation for exposure sequence item depending on camera values
  - [ ] Better name for sequence files if no filter wheel is available
- - [ ] Allow to specify display name
+ - [ ] Allow to specify display name for sequences and jobs
 
 ## Bugfixes
  - [ ] histogram doesn't update correctly
