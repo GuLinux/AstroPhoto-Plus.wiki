@@ -20,6 +20,7 @@
  - [ ] Better name for sequence files if no filter wheel is available
  - [ ] Allow to specify display name for sequences and jobs
  - [ ] Config for setting max memory size for exposure sequences
+ - [ ] Disk space indicator/notification
 
 ## Bugfixes
  - [ ] histogram doesn't update correctly
