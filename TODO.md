@@ -14,7 +14,7 @@
  - [ ] Alignment moodule (using INDI alignment driver)
  - [ ] Polar alignment module (depends on alignment module)
  - [ ] Telescope control
- - [ ] Autoguider (via PHD, or custom implementation)
+ - [ ] Autoguider (via PHD, or custom implementation - donuts?)
  - [ ] Keyboard shortcuts
  - [ ] Add min/max validation for exposure sequence item depending on camera values
  - [ ] Better name for sequence files if no filter wheel is available
