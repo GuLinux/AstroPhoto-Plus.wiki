@@ -28,3 +28,5 @@
  - [ ] Rename "devices" to "drivers" in INDI service page
  - [ ] Rename "Sequence Item" to "Job"
  - [ ] allow temporary values in input field
+ - [ ] "busy" status for sequences (waiting for images to be saved)
+ - [ ] fix reset to work also for running (stale) sequences, or autodetecting them
