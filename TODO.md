@@ -31,3 +31,4 @@
  - [ ] "busy" status for sequences (waiting for images to be saved)
  - [ ] fix reset to work also for running (stale) sequences, or autodetecting them
  - [ ] bugged images handling (check for file existing, clean after reset)
+ - [ ] blob mode: source camera verification
