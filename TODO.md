@@ -2,6 +2,7 @@
  - new commands:
    - [ ] Pause sequence (timed, or with "Continue?" modal dialog)
    - [ ] Set work directory
+   - [ ] Set camera temperature
  - Notification system:
    - [ ] Native browser notifications (depends on ssl certificate)
    - [ ] Play sound on server for critical events
