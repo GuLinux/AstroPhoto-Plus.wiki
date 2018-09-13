@@ -17,18 +17,19 @@
  - [ ] Telescope control
  - [ ] Autoguider (via PHD, or custom implementation - donuts?)
  - [ ] Keyboard shortcuts
+ - [ ] Allow to specify display name for sequences and jobs
+ - [ ] Disk space indicator/notification
+
+## Improvements
  - [ ] Add min/max validation for exposure sequence item depending on camera values
  - [ ] Better name for sequence files if no filter wheel is available
- - [ ] Allow to specify display name for sequences and jobs
- - [ ] Config for setting max memory size for exposure sequences
- - [ ] Disk space indicator/notification
+ - [ ] Rename "Sequence Item" to "Job"
+ - [ ] Rename "devices" to "drivers" in INDI service page
+ - [ ] fix reset to work also for running (stale) sequences, or autodetecting them
 
 ## Bugfixes
  - [x] histogram doesn't update correctly
- - [ ] Rename "devices" to "drivers" in INDI service page
- - [ ] Rename "Sequence Item" to "Job"
  - [x] allow temporary values in input field
  - [ ] "busy" status for sequences (waiting for images to be saved)
- - [ ] fix reset to work also for running (stale) sequences, or autodetecting them
  - [ ] bugged images handling (check for file existing, clean after reset)
  - [ ] blob mode: source camera verification
