@@ -26,7 +26,7 @@
 
 ## Improvements
  - [x] Add min/max validation for exposure sequence item depending on camera values
- - [ ] Better name for sequence files if no filter wheel is available
+ - [x] Better name for sequence files if no filter wheel is available
  - [ ] Rename "Sequence Item" to "Job"
  - [ ] Rename "devices" to "drivers" in INDI service page
  - [ ] fix reset to work also for running (stale) sequences, or autodetecting them
