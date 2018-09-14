@@ -39,3 +39,5 @@
  - [ ] bugged images handling (check for file existing, clean after reset)
  - [ ] blob mode: source camera verification
  - [ ] loading indicator on Images
+ - [ ] switch properties not changeable in INDI Property sequence job
+ - [ ] sequence error is not always correctly triggered
