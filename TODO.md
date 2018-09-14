@@ -22,7 +22,7 @@
  - [ ] Allow to use variables in sequence jobs (particularly for shell jobs)
 
 ## Improvements
- - [ ] Add min/max validation for exposure sequence item depending on camera values
+ - [x] Add min/max validation for exposure sequence item depending on camera values
  - [ ] Better name for sequence files if no filter wheel is available
  - [ ] Rename "Sequence Item" to "Job"
  - [ ] Rename "devices" to "drivers" in INDI service page
