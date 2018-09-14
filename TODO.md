@@ -28,6 +28,7 @@
  - [ ] Rename "Sequence Item" to "Job"
  - [ ] Rename "devices" to "drivers" in INDI service page
  - [ ] fix reset to work also for running (stale) sequences, or autodetecting them
+ = [ ] histogram in image viewer
 
 ## Bugfixes
  - [x] histogram doesn't update correctly
