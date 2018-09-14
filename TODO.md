@@ -3,6 +3,8 @@
    - [ ] Pause sequence (timed, or with "Continue?" modal dialog)
    - [ ] Set work directory
    - [ ] Set camera temperature
+   - [ ] Dithering (depends on autoguider)
+   - [ ] GoTo (might depend on telescope module and astrometry solver)
  - Notification system:
    - [ ] Native browser notifications (depends on ssl certificate)
    - [ ] Play sound on server for critical events
