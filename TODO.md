@@ -20,6 +20,7 @@
  - [ ] Allow to specify display name for sequences and jobs
  - [ ] Disk space indicator/notification
  - [ ] Allow to use variables in sequence jobs (particularly for shell jobs)
+ - [ ] File manager with FITS viewer
 
 ## Improvements
  - [x] Add min/max validation for exposure sequence item depending on camera values
@@ -34,3 +35,4 @@
  - [ ] "busy" status for sequences (waiting for images to be saved)
  - [ ] bugged images handling (check for file existing, clean after reset)
  - [ ] blob mode: source camera verification
+ - [ ] loading indicator on Images
