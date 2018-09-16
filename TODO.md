@@ -29,7 +29,7 @@
  - [x] Better name for sequence files if no filter wheel is available
  - [x] Rename "Sequence Item" to "Job"
  - [x] Rename "devices" to "drivers" in INDI service page
- - [ ] fix reset to work also for running (stale) sequences, or autodetecting them
+ - [x] fix reset to work also for running (stale) sequences, or autodetecting them
  - [ ] histogram in image viewer
  - [ ] `Enter` key to accept dialogs
 
@@ -38,7 +38,7 @@
  - [x] allow temporary values in input field
  - [ ] "busy" status for sequences (waiting for images to be saved)
  - [ ] bugged images handling (check for file existing, clean after reset)
- - [ ] blob mode: source camera verification
+ - [x] blob mode: source camera verification
  - [ ] loading indicator on Images
  - [ ] switch properties not changeable in INDI Property sequence job
  - [ ] sequence error is not always correctly triggered
