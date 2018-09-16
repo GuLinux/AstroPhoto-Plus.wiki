@@ -43,3 +43,4 @@
  - [ ] loading indicator on Images
  - [ ] switch properties not changeable in INDI Property sequence job
  - [ ] sequence error is not always correctly triggered
+ - [ ] sequence error on stop
