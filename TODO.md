@@ -2,7 +2,7 @@
  - new commands:
    - [ ] Pause sequence (timed, or with "Continue?" modal dialog)
    - [ ] Set work directory
-   - [ ] Set camera temperature
+   - [x] Set camera temperature (works with INDI property job, by setting the "wait" flag)
    - [ ] Dithering (depends on autoguider)
    - [ ] GoTo (might depend on telescope module and astrometry solver)
  - Notification system:
