@@ -33,6 +33,7 @@
  - [ ] rework exposure sequence job, as it's getting more and more confused
  - [ ] histogram in image viewer
  - [ ] `Enter` key to accept dialogs
+ - [ ] Add binning in Camera tab
 
 ## Bugfixes
  - [x] histogram doesn't update correctly
