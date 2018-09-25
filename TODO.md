@@ -34,6 +34,7 @@
  - [ ] histogram in image viewer
  - [ ] `Enter` key to accept dialogs
  - [ ] Add binning in Camera tab
+ - [ ] `Wait` in set property job should have a timeout setting
 
 ## Bugfixes
  - [x] histogram doesn't update correctly
