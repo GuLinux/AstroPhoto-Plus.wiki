@@ -43,6 +43,7 @@
  - [x] switch properties not changeable in INDI Property sequence job
  - [ ] sequence error is not always correctly triggered
  - [ ] sequence error on stop
+ - [ ] redirection issues (default page)
 
 ## Tech Debt
  - [ ] Remove or refactor controller
@@ -53,3 +54,4 @@
  - [x] Rename "Sequence Item" to "Job"
  - [x] Rename "devices" to "drivers" in INDI service page
  - [ ] rework exposure sequence job, as it's getting more and more confused (use new `BLOBClient` class)
+ - [ ] try gevent again as worker type
