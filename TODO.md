@@ -1,6 +1,6 @@
 ## Features
  - new commands:
-   - [ ] Pause sequence (timed, or with "Continue?" modal dialog)
+   - [ ] Pause/Stop sequence (timed, or with "Continue?" modal dialog)
    - [ ] Set work directory
    - [x] Set camera temperature (works with INDI property job, by setting the "wait" flag)
    - [ ] Dithering (depends on autoguider)
@@ -32,6 +32,11 @@
  - [ ] `Enter` key to accept dialogs
  - [ ] Add binning in Camera tab
  - [ ] `Wait` in set property job should have a timeout setting
+ - [ ] Retry connection
+ - [ ] Better management for existing files:
+   - Skip shot if file exists
+   - Overwrite
+   - Change directory
 
 ## Bugfixes
  - [x] histogram doesn't update correctly
