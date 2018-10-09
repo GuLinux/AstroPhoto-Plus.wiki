@@ -15,6 +15,9 @@
  - [ ] Sequence and/or sequence item templates
  - [ ] focusing help (depends on image viewer)
  - [ ] Alignment moodule (using INDI alignment driver)
+     - local alignment
+     - online alignment
+     - remote alignment (use INDI server on client)
  - [ ] Polar alignment module (depends on alignment module)
  - [ ] Telescope control
  - [ ] Autoguider (via PHD, or custom implementation - donuts?)
