@@ -36,6 +36,7 @@
  - [ ] Add binning in Camera tab
  - [ ] `Wait` in set property job should have a timeout setting
  - [ ] Retry connection
+ - [ ] Support remote indi server devices (useful for alignment module)
  - [ ] Better management for existing files:
    - Skip shot if file exists
    - Overwrite
