@@ -43,7 +43,7 @@
    - Change directory
 
 ## Bugfixes
- - [ ] handle colour images
+ - [ ] handle colour images, or handle debayer
  - [x] histogram doesn't update correctly
  - [x] allow temporary values in input field
  - [ ] "busy" status for sequences (waiting for images to be saved)
