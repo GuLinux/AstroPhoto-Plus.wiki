@@ -7,6 +7,6 @@
 ## Tech Debt
  - [ ] Remove or refactor controller
  - [ ] Refactoring of INDI backend
-  - [ ] Server -> Client
-  - [ ] Devices initialization review
-  - [ ] Singleton/controller?
+   - [ ] Server -> Client
+   - [ ] Devices initialization review
+   - [ ] Singleton/controller?
