@@ -29,10 +29,11 @@ You will also need a redis instance, that must already be up and running before 
 ```
 cd backend
 DEV_MODE=1 ./start-server --log-level debug
+```
 
 ### Start frontend
 ```
 cd frontend
-npm install
-npm start
+yarn install
+yarn start
 ```
