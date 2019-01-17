@@ -1,4 +1,4 @@
-# Installing StarQuew
+# Installing AstroPhoto Plus
 
 At the moment you can choose between debian/ubuntu packages and generic tar archives.
 
